@@ -1,0 +1,159 @@
+* {
+    margin: 0; /* Juntarlos con margen 0 */
+    padding: 0; /**/
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif; /* Cambiado a Roboto */
+}
+
+.main{
+    display: block;
+}
+
+/* Estilos para la sección de botones de filtrado */
+.filtros {
+    display: flex;
+    justify-content: flex-start;
+    margin-top: 30px;
+    padding: 15px;
+    border-radius: 100%;
+}
+
+.filtro-boton {
+    background-color: rgb(60, 185, 235); 
+    color: black; /* Color de texto blanco */
+    border: none;
+    padding: 12px 80px;
+    border-radius: 10px; /* Bordes redondeados */
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin: 0 10px; /* Agrega espacio horizontal entre los botones */
+}
+
+.filtro-boton:hover {
+    color: yellow;
+    background-color: #3B90C9; /* Color de fondo más oscuro al pasar el mouse */
+}
+
+/* Opcional: para pantallas pequeñas */
+@media (max-width: 768px) {
+    .filtros {
+        flex-wrap: wrap; /* Los botones se colocan en nuevas filas si el espacio es limitado */
+    }
+    .filtro-boton {
+        width: 100%; /* Botones ocupan todo el ancho disponible */
+        margin-bottom: 10px;
+    }
+}
+
+/* Título */
+.titulo-populares {
+    text-align: left;
+    padding-left: 20px;
+    padding-top: 50px;
+    font-size: 36px; /* Tamaño del texto */
+    margin-bottom: 20px;
+    color:white;
+    font-weight: bold;
+}
+
+/* Carrusel */
+.carrusel {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.contenedor-libros {
+    overflow: hidden; /* Oculta los libros que se salen del contenedor */
+    width: 95%; /* Ancho ajustable */
+    display:flex;
+    justify-content: flex-start;
+    margin-bottom: 70px; /* Aumentar el margen inferior del contenedor de libros */
+}
+
+.libros {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+    width: 100%; /* Ocupa todo el ancho disponible */
+}
+
+.libro {
+    min-width: 200px;
+    margin: 0 10px;
+    background-color: #f4f4f9;
+    padding: 10px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.imagen-libro {
+    width: 100%; /* Imagen ocupa todo el ancho del contenedor del libro */
+    height: 300px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    object-fit: cover;
+}
+
+.autor {
+    margin: 5px 0;
+    font-size: 14px;
+    font-weight: normal;
+    color: #555;
+}
+
+.anio {
+    font-size: 12px;
+    color: #999;
+}
+
+/* Flechas */
+.flecha {
+    background-color: transparent;
+    border: none;
+    font-size: 36px;
+    cursor: pointer;
+    user-select: none;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    padding: 0px;
+}
+
+.izquierda {
+    left: 0;
+}
+
+.derecha {
+    right: 0;
+}
+
+/* Flechas al hacer hover */
+.flecha:hover {
+    color: #333;
+}
+
+/* Opcional: para pantallas pequeñas */
+@media (max-width: 768px) {
+    .libro {
+        min-width: 150px;
+        font-size: 16px;
+    }
+    .imagen-libro {
+        height: 200px;
+    }
+}
+
+.slider-container {
+    display: flex;
+    overflow-x: scroll; /* Asegura que las imágenes se puedan desplazar */
+  }

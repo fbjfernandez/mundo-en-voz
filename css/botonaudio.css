@@ -1,0 +1,21 @@
+#toggle-audio {
+    background-color: #007bff; /* Color de fondo */
+    color: white; /* Color del texto */
+    border: none; /* Sin borde */
+    border-radius: 20px; /* Esquinas redondeadas */
+    padding: 15px 800px; /* Altura y ancho del botón, más ancho */
+    font-size: 1.2em; /* Tamaño del texto */
+    cursor: pointer; /* Cursor de puntero al pasar el mouse */
+    transition: background-color 0.3s, transform 0.2s; /* Transiciones suaves */
+    display: inline-block; /* Asegurar que el botón respete el padding */
+    margin-top: 20px; /* Separación de los botones de filtrado */
+}
+
+#toggle-audio:hover {
+    background-color: #0056b3; /* Color al pasar el mouse */
+    transform: scale(1.05); /* Efecto de aumento al pasar el mouse */
+}
+
+#toggle-audio:active {
+    transform: scale(0.95); /* Efecto de reducción al hacer clic */
+}
